@@ -9,8 +9,6 @@
 [![My Skills](https://skillicons.dev/icons?i=nodejs,ts,js,react,express,prisma,postgres,sqlite,tailwind,vite,jest,docker,firebase,git,html,css&perline=16)](https://skillicons.dev)
 
 ---
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fernando-henrique-16a071278/)
 [![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:fernando.h.357@outlook.com)
-
-![footer](https://capsule-render.vercel.app/api?type=venom&color=0:0a1a3e,100:0a0a2e&height=120&section=footer)
+![footer](https://capsule-render.vercel.app/api?type=venom&color=0:0a1a3e,100:0a0a2e&height=10&section=footer)
