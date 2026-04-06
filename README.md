@@ -6,10 +6,6 @@
 
 </div>
 
-<br>
-
-<br>
-
 [![My Skills](https://skillicons.dev/icons?i=nodejs,ts,js,react,express,prisma,postgres,sqlite,tailwind,vite,jest,docker,firebase,git,html,css&perline=16)](https://skillicons.dev)
 
 ---
